@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/dhayananth42-source/Leetcode_Journey/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/dhayananth42-source/Leetcode_Journey/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/dhayananth42-source/Leetcode_Journey/tree/master/0035-search-insert-position) |
+| [0162-find-peak-element](https://github.com/dhayananth42-source/Leetcode_Journey/tree/master/0162-find-peak-element) |
 | [0200-number-of-islands](https://github.com/dhayananth42-source/Leetcode_Journey/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/dhayananth42-source/Leetcode_Journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/dhayananth42-source/Leetcode_Journey/tree/master/0215-kth-largest-element-in-an-array) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/dhayananth42-source/Leetcode_Journey/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/dhayananth42-source/Leetcode_Journey/tree/master/0035-search-insert-position) |
+| [0162-find-peak-element](https://github.com/dhayananth42-source/Leetcode_Journey/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/dhayananth42-source/Leetcode_Journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/dhayananth42-source/Leetcode_Journey/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/dhayananth42-source/Leetcode_Journey/tree/master/0278-first-bad-version) |
